@@ -30,11 +30,11 @@
 <!-- ================================= -->
 
 <p align="center">
-  <a href="https://github.com/sweetcollie/DNI">DNI ♡</a>
- 　·
+  <a href="https://github.com/sweetcollie/DNI">DNI</a>
+ 　·　
   <a href="https://github.com/sweetcollie/besties">♡</a>
-  　·
-  <a href="https://sweetpowkyy.straw.page">Strawpage ♡</a>
+ 　·　
+  <a href="https://sweetpowkyy.straw.page/">Strawpage</a>
 </p>
 
 

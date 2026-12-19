@@ -30,7 +30,7 @@
 <!-- ================================= -->
 
 <p align="center">
-  <a href="(https://sweetpowkyy.straw.page/)">Straw</a>
+  <a href="https://github.com/sweetcollie/DNI">DNI ♡</a>
 </p>
 
 

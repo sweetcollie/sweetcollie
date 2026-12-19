@@ -3,7 +3,7 @@
 <!-- ================================= -->
 
 <p align="center">
-  <img src="bannerrrrrrrrrr.gif" width="40%">
+  <img src="bannerrrrrrrrrr.gif" width="60%">
 </p>
 
 

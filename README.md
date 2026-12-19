@@ -21,7 +21,7 @@
 <!-- ================================= -->
 
 <p align="center">
-  <img src="dokko-лосяш.gif" width="75%">
+  <img src="dokko-лосяш.gif" width="50%">
 </p>
 
 
@@ -39,7 +39,7 @@
 <!-- ================================= -->
 
 <p align="center">
-  <img src="chikogif.gif" width="150">
+  <img src="chikogif.gif" width="100">
 </p>
 
 <!--

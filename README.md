@@ -12,7 +12,7 @@
 <!-- ================================= -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=24&duration=4000&pause=100000&color=C49A32&center=true&vCenter=true&width=850&lines=%F0%91%A3%B2%E2%9D%9E+++%F0%9D%90%96%F0%9D%90%9E%F0%9D%90%A5%F0%9D%90%9C%F0%9D%90%A8%F0%9D%90%A6%F0%9D%90%9E+%F0%9D%90%AD%F0%9D%90%A8+%F0%9D%90%A6%F0%9D%90%B2+%F0%9D%90%A9%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%9F%F0%9D%90%A2%F0%9D%90%A5%F0%9D%90%9E+%E2%99%A1++++.%E1%90%9F.%E1%90%9F">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=22&duration=999999&pause=999999&color=C49A32&center=true&vCenter=true&width=750&lines=-+%E2%9C%9A+++%F0%9D%90%96%F0%9D%90%9E%F0%9D%90%A5%F0%9D%90%9C%F0%9D%90%A8%F0%9D%90%A6%F0%9D%90%9E+%F0%9D%90%AD%F0%9D%90%A8+%F0%9D%90%A6%F0%9D%90%B2+%F0%9D%90%A9%F0%9D%90%AB%F0%9D%90%A8%F0%9D%90%9F%F0%9D%90%A2%F0%9D%90%A5%F0%9D%90%9E+%E2%99%A1++++.%E1%90%9F.%E1%90%9F">
 </p>
 
 

@@ -3,7 +3,7 @@
 <!-- ================================= -->
 
 <p align="center">
-  <img src="bannersito.gif" width="70%">
+  <img src="starsbanner1.png" width="70%">
 </p>
 
 
@@ -41,6 +41,13 @@
 <p align="center">
   <img src="chikogif.gif" width="100">
 </p>
+
+<p align="center">
+  <img src="starsbanner2.png" width="70%">
+</p>
+<!-- ================================= -->
+<!--          GIF DECORATIVO           -->
+<!-- ================================= -->
 
 <!--
 **sweetcollie/sweetcollie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
